@@ -6,24 +6,24 @@
   <title>Glitch Hub</title>
 
   <!-- Open Graph / Discord Embed -->
-  <meta property="og:title" content="Idiocracy">
-  <meta property="og:description" content="Join us in Idiocracy where everything is stupid but no one cares. Idiocracy is a safe place for everyone of all walks of life, no matter their age!">
-  <meta property="og:image" content="images/preview.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Glitch Hub">
+  <meta property="og:description" content="Join the Glitch Hub Discord community!">
+  <meta property="og:image" content="https://jayfrostx.github.io/Discord-redirect-link/images/preview.png">
   <meta property="og:url" content="https://jayfrostx.github.io/Discord-redirect-link/">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Glitch Hub">
+  <meta name="twitter:description" content="Join the Glitch Hub Discord community!">
+  <meta name="twitter:image" content="https://jayfrostx.github.io/Discord-redirect-link/images/preview.png">
 
   <link rel="stylesheet" href="style.css">
 
   <script>
-    // CHANGE THE DISCORD INVITE HERE. The redirect and fallback link
-    // both use this single value, so they cannot get out of sync.
+    // Keep the redirect and fallback link pointed at the same invite.
     const DISCORD_INVITE_URL = "https://discord.gg/XGwRcpb5ZP";
 
     window.addEventListener("DOMContentLoaded", () => {
-      const joinLink = document.getElementById("join-link");
-      joinLink.href = DISCORD_INVITE_URL;
-
-      // replace() prevents the redirect page being left in browser history.
+      document.getElementById("join-link").href = DISCORD_INVITE_URL;
       window.location.replace(DISCORD_INVITE_URL);
     });
   </script>
